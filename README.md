@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Akif Ahnaf Shafi
+# Hi, I'm Akif Ahnaf Shafi
 
 ### 🎓 HSC Graduate (Science) · Class of 2026
 
@@ -19,13 +19,9 @@
 
 Excel · PowerPoint · Google Docs and Sheets · Canva · Photo and video editing
 
-## 🤝 Soft Skills
-
-Communication · Leadership · Teamwork · Problem solving
-
 ## 🏆 Achievements
 
-Certificates and crests in cricket, science projects, mathematics and quiz competitions
+Certificates and crests in sports, science projects, mathematics and quiz competitions
 
 ## 🌱 Activities
 
