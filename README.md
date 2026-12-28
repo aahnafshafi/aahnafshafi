@@ -8,7 +8,7 @@
 
 ## 🧬 About Me
 
-I'm an HSC Science graduate living in **Dhaka, Bangladesh**, drawn to **biology, microbiology, genetics and bioinformatics**. This is the start of my journey, and I'll use this space to record what I learn and create.
+I'm an HSC Science graduate living in **Dhaka, Bangladesh**. This is the start of my journey, and I'll use this space to record what I learn and create.
 
 > 🌱 *Building my own identity, one step at a time.*
 
